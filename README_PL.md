@@ -16,20 +16,21 @@ Domyślna rozdzielczość builda to 1920 × 1080. W trybie pełnoekranowym gra k
 
 ## Sterowanie
 
+- W menu i na ekranach wyników: `WASD` lub strzałki — nawigacja, `Enter` — wybór, `Esc` — powrót lub wznowienie. W ustawieniach `A/D` i strzałki lewo/prawo zmieniają wartość suwaka.
 - `A` / `D` lub strzałki: ruch
 - `Spacja`, `W` lub strzałka w górę: skok (przytrzymaj, by skoczyć wyżej)
 - `Q`: aktywuj Echo na 3,8 sekundy; Q ponownie wraca do Materii (zmieniaj fazę w locie)
 - `R`: restart bieżącego poziomu
 - `Esc`: pauza / powrót do gry
-- Kontroler: lewy drążek lub krzyżak — ruch, dolny przycisk — skok, lewy przycisk — Echo, `Start` — pauza. Przyciski menu i lista poziomów są dostępne z kontrolera, a podpowiedzi przełączają się na ostatnio używane urządzenie.
+- Kontroler: lewy drążek lub krzyżak — ruch i nawigacja menu, dolny przycisk — skok i wybór, lewy przycisk — Echo, wschodni — powrót, `Start` — pauza. Lista poziomów działa z klawiatury i kontrolera, a podpowiedzi przełączają się na ostatnio używane urządzenie.
 
 W menu **Ustawienia** można osobno zmienić głośność muzyki i efektów, przełączyć tryb pełnoekranowy oraz wyłączyć drgania kamery. Ustawienia zapisują się lokalnie.
 
-Po zaliczeniu etapu pojawia się podsumowanie: rdzenie obowiązkowe i bonusowe, wspomnienie, czas względem celu, zgony, gwiazdki oraz informacja o rekordzie. Gracz wybiera następny poziom, powtórkę albo menu; Enter przechodzi dalej z ekranu wyniku. Po kontakcie z lawą postać tonie przez krótką animację z czerwonymi znakami X zamiast oczu, a dopiero później pokazuje się ekran końca próby. Gra używa delikatnej, generowanej w kodzie muzyki tła oraz osobnych sygnałów śmierci i ukończenia etapu.
+Po zaliczeniu etapu pojawia się podsumowanie: rdzenie obowiązkowe i bonusowe, wspomnienie, czas względem celu, zgony, gwiazdki oraz informacja o rekordzie. Gracz wybiera następny poziom, powtórkę albo menu. Po kontakcie z lawą postać tonie przez krótką animację z czerwonymi znakami X zamiast oczu, a dopiero później pokazuje się ekran końca próby. Muzyka korzysta z dwóch loopów WAV skomponowanych przez tinytunatunes: eksploracyjnego 90 BPM i napięcia 112 BPM. Przybliżająca się lawa płynnie wycisza pierwszy loop i wprowadza szybszą ścieżkę zagrożenia. Fanfary przy przejściu poziomu oraz dźwięk śmierci są osobnymi efektami.
 
 Złoty rdzeń jest opcjonalny. Zbierz go, by zdobyć ocenę za wszystkie rdzenie.
 
-Echo od razu odsłania i uruchamia fioletowe platformy. Rdzenie niewłaściwej fazy są widoczne jako przygaszone podpowiedzi, a można je zebrać tylko w wymaganej fazie. HUD pokazuje liczbę rdzeni i postęp na osobnych, świetlnych znacznikach. Aby zmienić fazę bez utraty podłoża, skocz i naciśnij Q w locie. Echo nie zużywa energii, ale wygasa po 3,8 sekundy. Poza tym w Echo postać nabiera jasnoniebieskiego blasku, a przejściu towarzyszy fala świetlna i krótki dźwięk syntezatora.
+Echo od razu odsłania i uruchamia fioletowe platformy. Rdzenie niewłaściwej fazy są widoczne jako przygaszone podpowiedzi, a można je zebrać tylko w wymaganej fazie. HUD pokazuje liczbę rdzeni i postęp na osobnych, świetlnych znacznikach. Licznik przy pasku Echa odmierza pozostałe sekundy, a ostatnią sekundę podkreśla pulsujący kolor ostrzegawczy. Aby zmienić fazę bez utraty podłoża, skocz i naciśnij Q w locie. Echo nie zużywa energii, ale wygasa po 3,8 sekundy. Poza tym w Echo postać nabiera jasnoniebieskiego blasku, a przejściu towarzyszy fala świetlna i krótki dźwięk syntezatora.
 
 ## Samouczek i poziomy
 
@@ -72,6 +73,7 @@ Platformy tej samej fazy są układane naprzemiennie po lewej i prawej stronie s
 - `EchoMemoryFragment.cs` — zbieranie opcjonalnych wspomnień.
 - `EchoArt.cs` — obsługa atlasu postaci i tekstury szybu oraz tworzenie lekkich poświat i kryształów.
 - `Assets/Resources/EchoArt/` — atlas postaci 1024 × 704 i kafel industrialnego szybu 2048 × 2048.
+- `Assets/Resources/Audio/` — loop exploration i loop tension w formacie WAV, przełączane płynnym crossfadem.
 - `Assets/Editor/EchoShiftSceneBuilder.cs` — tworzenie sceny startowej z menu Unity.
 
 Główne pliki logiki gry znajdują się w `Assets/Scripts`.

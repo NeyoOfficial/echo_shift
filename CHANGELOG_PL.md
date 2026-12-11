@@ -1,5 +1,22 @@
 # Dziennik zmian Echo Shift
 
+## 11 grudnia 2026 — dopasowanie muzyki do zagrożenia lawą
+
+- Zastąpiono autorskie syntezowane pętle muzyką tinytunatunes: eksploracyjną (90 BPM) i napięcia (112 BPM). Są to pełne utwory WAV, nie krótkie efekty tonowe.
+- W miarę zbliżania się lawy eksploracyjna ścieżka płynnie cichnie, a szybsza, ciemniejsza pętla napięcia przejmuje podkład. Zmiana uwzględnia dystans postaci i moment rozpoczęcia wzrostu lawy.
+- Dodano źródło i warunki licencji w `Inne/README.md`; kamera pozostaje bez zmian.
+
+## 11 grudnia 2026 — sterowanie menu, muzyka i timer Echa
+
+- Dodano nawigację po wszystkich menu, ekranach pauzy i podsumowania za pomocą WASD lub strzałek. Enter zatwierdza wybór, Esc cofa lub wznawia grę; suwaki ustawień można regulować lewo/prawo. Zachowano nawigację i zatwierdzanie kontrolerem.
+- Dodano krótką fanfarę przy przejściu do kolejnego poziomu. Muzyka tła przyspiesza, a niski rytmiczny motyw narasta, gdy lawa zbliża się do postaci. Pozostawiono dźwięk śmierci lawowej i ukończenia kampanii.
+- Wskaźnik fazy Echa pokazuje czas z dokładnością do dziesiątej sekundy; ostatnia sekunda wyróżnia się pulsującym kolorem ostrzegawczym.
+- Zaktualizowano polską i angielską stronę projektu oraz opis sterowania w grze.
+
+### Status
+
+Zmiany zapisano w kodzie i dokumentacji. Projekt nie był uruchamiany w Unity w tej sesji, dlatego dźwięk, nawigacja i wygląd HUD-u wymagają potwierdzenia po imporcie lub uruchomieniu projektu.
+
 ## 7 grudnia 2026 — sekwencja i animacja wypływu lawy
 
 - Dodano widoczne napełnianie kanałów magmą: aktywny strumień pojawia się po krótkim opóźnieniu i przesuwa się przez kolejne odcinki rur od wlotu do wylotu.
